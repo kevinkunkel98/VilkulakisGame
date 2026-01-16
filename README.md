@@ -40,7 +40,7 @@ The easiest way to run Vilkolakis is using Docker. This method automatically set
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/your-username/vilkolakis.git
+   git clone https://github.com/kevinkunkel98/VilkulakisGame.git
    cd vilkolakis
    ```
 
